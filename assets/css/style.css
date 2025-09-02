@@ -1,0 +1,150 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: rgb(233, 234, 235);
+    padding: 5px;
+    color: black;
+    border-bottom: black solid; 
+    margin-bottom: 20px;
+    transition: 1s ease-in-out;
+    }
+ 
+.nav{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-weight: 600;
+}
+.unline{
+    border-bottom: 3px solid rgba(0, 0, 0, 0.437);
+    padding-bottom: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    transition: 200ms ease;
+}
+
+a:hover{
+     border-bottom: 3px solid rgba(0, 0, 0, 0.437);
+    padding-bottom: 5px;
+}
+
+.tagline{
+ color: rgb(122, 10, 227);
+ font-weight: bold;
+}
+
+.primary{
+    color: rgb(4, 4, 4);
+    font-size: 42px;
+}
+
+.button{
+    background-color: blueviolet;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 10px 30px;
+    border: none;
+} 
+
+.home{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    gap: 15px;
+}
+
+.skills{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn{
+    border: none;
+    padding:8px 30px ;
+    color: red;
+    border-radius:5px ;
+    margin-top:20px ;
+    transition:0.3s ease ;
+}
+
+.profile{
+    width:300px ;
+    height: 250px;
+    object-fit: cover;
+    transition:1s ease ;
+}
+
+.text{
+    color: red;
+}
+
+.profile{
+    border-radius: 100% ;
+}
+
+/* .header:hover{
+    padding: 30px 0px; background-color: black;
+} */
+
+.btn:hover{
+    padding:10px 33px ;
+    font-size:20px ;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(7, 7, 7);
+    transition:0.3s ease-in-out ;
+}
+
+a:hover{
+    border-bottom:3px rgb(183, 183, 202) solid ;
+    padding-bottom:5px ;
+}
+
+.works{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px ;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px ;
+}
+
+@media only screen and (max-width: 600px) {
+/* isi  */
+    .header{
+        flex-direction: column;
+    }
+}
+    .nav{
+        gap: ;
+    }
